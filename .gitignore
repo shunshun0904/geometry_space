@@ -1,0 +1,58 @@
+# このリポジトリは公開している。コンペの提供データ・その加工物・予測値・投稿ファイルは
+# 参加規約（第4条 秘密保持、第5条 再配布の禁止）によりコミットしてはならない。
+# 念のため、データになりうる拡張子は場所を問わず除外する。
+
+# データ置き場（提供データ・国土数値情報・中間生成物）
+data/
+outputs/
+submissions/
+models/
+logs/
+
+# データになりうるファイル
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.h5
+*.xlsx
+*.xls
+*.zip
+*.gz
+*.7z
+*.pdf
+
+# GIS
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.gml
+*.xml
+*.geojson
+*.gpkg
+
+# ノートブックは出力にデータが残りやすいので、置くときは出力を消してから明示的に追加する
+*.ipynb
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS / エディタ
+.DS_Store
+.vscode/
+.idea/
