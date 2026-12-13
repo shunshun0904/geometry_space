@@ -32,6 +32,7 @@ scripts/
   ksj_download.py        条件を指定してダウンロード
   fetch_ksj_national.sh  特徴量に使う全国データをまとめて取得
   build_ksj_features.py  対象メッシュの特徴量を作って保存
+  signate_api.py         SIGNATE の API で提供ファイルを取得し、投稿する（公式 CLI と同じ API）
 tests/test_mesh.py       メッシュ計算のテスト
 ```
 
@@ -54,6 +55,15 @@ python -m pytest
 ```
 
 提供データは、このリポジトリの外（既定は `../geometry_space_data`、環境変数 `GS_COMP_DIR` で変更可）に置きます。
+
+```bash
+python scripts/signate_api.py check      # 認証が通るか
+python scripts/signate_api.py download   # 提供ファイルを ../geometry_space_data/raw に保存
+```
+
+認証には SIGNATE のログイン用トークンが要ります。公式 CLI（`pip install signate`）の
+`signate token -e <メールアドレス>` か `signate google-login` で発行すると `~/.signate/signate.json` に保存され、
+このスクリプトはそれか環境変数 `SIGNATE_TOKEN` を読みます。トークンはリポジトリに入れないでください。
 
 ## 使っている国土数値情報
 

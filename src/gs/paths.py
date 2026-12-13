@@ -2,7 +2,8 @@
 
 GS_DATA_DIR  : 国土数値情報・中間生成物・出力の置き場（既定: <リポジトリ>/data）
 GS_COMP_DIR  : コンペの提供データ（既定: リポジトリと同じ階層の geometry_space_data）
-               提供データは公開リポジトリに入れないため、別の非公開リポジトリに置く。
+               提供データは公開リポジトリに入れないため、リポジトリの外に置く
+               （scripts/signate_api.py download で raw/ に取得する）。
 """
 
 from __future__ import annotations
