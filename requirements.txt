@@ -1,0 +1,13 @@
+catboost==1.2.10
+geopandas==1.2.1
+lightgbm==4.7.0
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+pyarrow==26.0.1
+pyogrio==0.13.0
+pypdf==6.17.0
+pytest==9.1.1
+scikit-learn==1.10.0
+shapely==2.2.0
+xgboost==3.4.1
